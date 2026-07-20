@@ -1,0 +1,64 @@
+/* Blog.css */
+
+.blog-card {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.blog-card h2 {
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.blog-card p {
+  margin: 0.3rem 0;
+  color: #555;
+}
+
+.blog-card a {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.blog-card a:hover {
+  text-decoration: underline;
+}
+
+.blog-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.like-button {
+  background-color: #fff;
+  color: #1976d2;
+  border: 1px solid #1976d2;
+  border-radius: 4px;
+  padding: 0.4rem 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.like-button:hover {
+  background-color: #e3f2fd;
+}
+
+.remove-button {
+  background-color: #fff;
+  color: #d32f2f;
+  border: 1px solid #d32f2f;
+  border-radius: 4px;
+  padding: 0.4rem 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.remove-button:hover {
+  background-color: #ffebee;
+}
